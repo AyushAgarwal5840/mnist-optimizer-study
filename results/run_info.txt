@@ -1,0 +1,9 @@
+Python 3.11.7
+PyTorch 2.8.0+cpu
+CPU (4 threads)
+Seed 42
+Epochs 5
+Batch size 128
+Training 54000
+Validation 6000
+Test 10000

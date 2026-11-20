@@ -1,0 +1,9 @@
+run,test_index,actual,predicted
+CNN + SGD momentum,9904,2,8
+CNN + SGD momentum,4808,3,5
+CNN + SGD momentum,6755,8,9
+CNN + SGD momentum,4479,9,7
+CNN + SGD momentum,9867,2,8
+CNN + SGD momentum,2754,6,0
+CNN + SGD momentum,720,5,8
+CNN + SGD momentum,5642,1,8

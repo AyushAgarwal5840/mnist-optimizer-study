@@ -1,0 +1,6 @@
+run,actual,predicted,count
+CNN + SGD momentum,2,7,14
+CNN + SGD momentum,8,0,12
+CNN + SGD momentum,4,9,12
+CNN + SGD momentum,6,0,10
+CNN + SGD momentum,9,7,8
