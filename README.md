@@ -1,4 +1,4 @@
-# Comparing optimizers for handwritten digit recognition
+# Comparing optimizers for handwritten digit Recognition
 
 This project asks two questions. Does a small CNN recognize handwritten digits better than a basic neural network? When we keep that CNN the same, which optimizer gets it to higher accuracy in five passes through the data?
 
