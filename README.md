@@ -20,7 +20,7 @@ The saved results came from PyTorch 2.8.0 on Windows using the CPU. Run time dep
 - **Data.** Take 54,000 images for training and 6,000 for validation from the official training set. Use the official 10,000 test images for the final comparison. Divide pixel values by 255.
 - **Baseline.** Flatten the image, then use one layer with 64 hidden units. Train with Adam.
 - **CNN.** Use two convolution layers with 8 and 16 filters, pooling after each one, and a final layer that gives ten digit scores.
-- **Optimizer comparison.** CNN + Adam is the reference. Compare it with plain SGD, SGD with momentum, and RMSprop. All four CNN runs start with the same weights, see the same batch order and use five epochs and a batch size of 128. The script records the learning rates used for each optimizer.
+- **Optimizer comparison.** CNN + Adam is the reference. Compare it with plain SGD, SGD with momentum, and RMSprop. All four CNN runs start with the same weights, see the same batch order and use five epochs and a batch size of 128. The scripts records the learning rates used for each optimizer.
 - **Evaluation.** Check validation accuracy after every epoch. Report test accuracy after epoch 5 for every run. Choose the CNN used in the error examples by final validation accuracy.
 
 ## Results after five epochs
